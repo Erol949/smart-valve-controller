@@ -1,0 +1,37 @@
+# --- FLUTTER & DART ---
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+# Neden: Flutter'ın her çalışmada kendi ürettiği devasa derleme (build) dosyalarıdır. 
+# Başka bir bilgisayarda 'flutter pub get' yazıldığında bunlar zaten sıfırdan üretilir.
+
+# --- DONANIM & PLATFORMIO (ESP32) ---
+.pio/
+# Neden: PlatformIO'nun kütüphaneleri ve derlenmiş C++ (firmware.bin) dosyalarını tutar. 
+# Yüzlerce MB yer kaplar ve gereksizdir. 'platformio.ini' dosyası sayesinde her PC'de yeniden indirilir.
+
+# --- İŞLETİM SİSTEMİ & IDE ÇÖPLERİ ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+# Neden: VS Code veya işletim sistemine (Windows/Mac) ait kişisel pencere/ayar dosyalarıdır. 
+# Başka bir geliştiricinin kendi ayarlarını bozmaması için dışarıda bırakılır.
+
+# --- GÜVENLİK & ÇEVRE DEĞİŞKENLERİ ---
+*.env
+# Neden: İleride şifrelerini, API anahtarlarını veya MQTT adreslerini bir .env dosyasında 
+# tutarsan yanlışlıkla GitHub'a (herkese açık şekilde) gitmesini engeller.
+
+# --- DERLENMİŞ UYGULAMA ÇIKTILARI ---
+*.apk
+*.ipa
+*.exe
+# Neden: Son kullanıcıya verilecek kurulum dosyalarının kaynak kod deposunda (repo) işi yoktur.
